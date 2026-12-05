@@ -1,0 +1,22 @@
+name: Kity
+version: ${project.version}
+main: pl.kity.KityPlugin
+api-version: '1.21'
+description: Kity z GUI (LuckPerms)
+commands:
+  kit:
+    description: Menu kitów / odbieranie kitu
+    usage: /kit [nazwa]
+    aliases: [kity]
+  akity:
+    description: Administracja kitami
+    usage: /akity [nowy|usun|edytuj|lista|reload]
+    permission: kit.admin
+    aliases: [akit]
+permissions:
+  kit.admin:
+    description: Dostęp do /akity
+    default: op
+  kit.bypass:
+    description: Brak cooldownu na kitach
+    default: op
